@@ -67,10 +67,8 @@ public class CYK {
         char startSymbol = grammar.getStartSymbol();
         if(table[0][n].contains(startSymbol)){
             return true;
-        }else{
-            return false;
-
         }
+            return false;
     }
 
 

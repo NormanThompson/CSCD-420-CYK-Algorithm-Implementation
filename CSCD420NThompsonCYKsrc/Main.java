@@ -50,7 +50,7 @@ public class Main {
             writer.close();
         } catch (Exception e) {
             System.out.println("Error in creating scanner or finding file");
-            System.out.println(e);
+            e.printStackTrace();
         }
     }
 }
