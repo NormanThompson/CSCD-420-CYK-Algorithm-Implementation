@@ -1,0 +1,39 @@
+3
+
+S --> BB
+S --> BB
+A --> BB
+A --> a
+B --> BB
+B --> b
+C --> BB
+C --> a
+
+2
+bbbb
+bbbbbbbbbb
+
+S --> AB
+A --> AA
+A --> AB
+A --> a
+B --> CC
+C --> b
+
+3
+aaabb
+aabbb
+ababa
+
+S --> AB
+A --> CD
+A --> CF
+B --> EB
+B --> c
+C --> a
+D --> b
+E --> c
+F --> AD
+
+1
+aaabbbcc
