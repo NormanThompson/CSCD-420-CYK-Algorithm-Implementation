@@ -1,7 +1,7 @@
 CYK Algorithm implementation
 
 Overview & Explanation:
-The attached project uses the Cocke-Younger-kasami (CYK) algorithm to analyze string membership in a given language. String membership is determined as to sum of many small calculations, using dynamic programming in O(n^3) time. Essentially, the brocess breaks a given string into multiple ordered substrings, starting with the shortest substrings and working up to the longest (the entire string). At each step in the dynamic programming process, the program determines whether or not starting with any given production can produce that substring, using previous entries in the table. At the end, if the start symbol can produce the longest substring, then we answer that yes, the string can be created in the given language.
+The attached project uses the Cocke-Younger-Kasami (CYK) algorithm to analyze string membership in a given language. String membership is determined as to sum of many small calculations, using dynamic programming in O(n^3) time. Essentially, the process breaks a given string into multiple ordered substrings, starting with the shortest substrings and working up to the longest (the entire string). At each step in the dynamic programming process, the program determines whether or not starting with any given production can produce that substring, using previous entries in the table. At the end, if the start symbol can produce the longest substring, then we answer that yes, the string can be created in the given language.
 
 Features:
 Takes productions in CNF (Chomsky Normal Form).
