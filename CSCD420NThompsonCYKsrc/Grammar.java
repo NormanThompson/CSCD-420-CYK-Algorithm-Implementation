@@ -1,9 +1,9 @@
 import java.util.*;
 public class Grammar {
     private char startSymbol;
-    private List<String> productions;
-    private Map<Character, Set<Character>> terminalRules;
-    private Map<String, Set<Character>> nonterminalRules;
+    private final List<String> productions;
+    private final Map<Character, Set<Character>> terminalRules;
+    private final Map<String, Set<Character>> nonterminalRules;
 
 
     public Grammar(){
